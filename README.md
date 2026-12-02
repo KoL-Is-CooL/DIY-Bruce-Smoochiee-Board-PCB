@@ -13,4 +13,4 @@ If you notice anything that could be improved or somthing that needs changing fe
 @king_of_lemons
 
 It is litterally just to connect a bunch of THT modules together, That is it!
-
+I'm going to also create a 3D printable case for it at some point aswell so keep a lookout on this repo :)
